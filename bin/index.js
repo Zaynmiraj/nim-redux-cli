@@ -102,6 +102,10 @@ function createRTKFiles() {
 import { configureStore } from "@reduxjs/toolkit";
 import backendApi from "./service/backendApi";
 import { NODE_ENV } from "../utils/constant";
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 export const store = configureStore({
   reducer: {
